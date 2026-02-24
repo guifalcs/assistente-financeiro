@@ -1,0 +1,28 @@
+# ============================================================
+# Finance Bot — Dependências essenciais (sem matplotlib)
+# Use este arquivo se pip install -r requirements.txt falhar
+# (ex.: Python 3.14 sem compilador C no Windows)
+# Instalar com: pip install -r requirements-core.txt
+# ============================================================
+
+# Telegram
+python-telegram-bot==21.5
+
+# Banco de dados
+sqlalchemy==2.0.36
+alembic==1.14.0
+
+# Variáveis de ambiente
+python-dotenv==1.0.1
+
+# Claude AI (opcional — NLP para linguagem natural)
+anthropic==0.40.0
+
+# Data e hora
+pytz==2024.2
+
+# Validação e formatação
+pydantic==2.10.3
+
+# Utilitários
+babel==2.16.0           # Formatação de moeda (R$)

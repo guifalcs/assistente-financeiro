@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"G:/Rebuild/high coded automation\" && python --version && pip --version 2>&1)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && python -m pip --version 2>&1)",
+      "Bash(grep:*)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -m pip install sqlalchemy==2.0.36 psycopg2-binary google-generativeai 2>&1)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -c \"\nimport sys\nsys.path.insert\\(0, '.'\\)\nfrom execution.core import config\nprint\\('config OK'\\)\nfrom execution.core import models\nprint\\('models OK'\\)\nfrom execution.core import database\nprint\\('database OK'\\)\nfrom execution.core import services\nprint\\('services OK'\\)\nfrom execution.core import ai\nprint\\('ai OK'\\)\nfrom execution.utils import formatters\nprint\\('formatters OK'\\)\nfrom execution.utils import validators\nprint\\('validators OK'\\)\nfrom execution.bot import middleware\nprint\\('middleware OK'\\)\nfrom execution.bot import handlers\nprint\\('handlers OK'\\)\n\" 2>&1)",
+      "Bash(tail:*)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -c \"\nimport sys\nsys.path.insert\\(0, '.'\\)\nfrom execution.core import config, models, database, services, ai\nfrom execution.utils import formatters, validators\nfrom execution.bot import middleware, handlers\nprint\\('Todos os módulos importados sem erros.'\\)\n\" 2>&1)",
+      "Bash(echo EXIT:$?:*)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -c \"\nimport socket, sys\nhost = 'aws-1-us-east-1.pooler.supabase.com'\nfor port in [6543, 5432]:\n    s = socket.socket\\(\\)\n    s.settimeout\\(5\\)\n    try:\n        s.connect\\(\\(host, port\\)\\)\n        print\\(f'porta {port}: ABERTA'\\)\n        s.close\\(\\)\n    except Exception as e:\n        print\\(f'porta {port}: BLOQUEADA \\({e}\\)'\\)\n\" 2>&1)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -c \"\nimport socket\n# Testar DNS do host direto\ntry:\n    ip = socket.gethostbyname\\('db.zcnpngyqumxvoumncgzd.supabase.co'\\)\n    print\\(f'direct host resolve: {ip}'\\)\nexcept Exception as e:\n    print\\(f'direct host DNS falhou: {e}'\\)\n\n# Testar porta 443 \\(HTTPS\\) no pooler — alguns ambientes permitem apenas 443/80\nimport socket\nhost = 'aws-1-us-east-1.pooler.supabase.com'\nfor port in [443, 80]:\n    s = socket.socket\\(\\)\n    s.settimeout\\(5\\)\n    try:\n        s.connect\\(\\(host, port\\)\\)\n        print\\(f'porta {port}: ABERTA'\\)\n        s.close\\(\\)\n    except Exception as e:\n        print\\(f'porta {port}: BLOQUEADA'\\)\n\" 2>&1)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -c \"from supabase import create_client; print\\('supabase OK'\\)\" 2>&1)",
+      "Bash(cd:*)",
+      "Bash(cd \"G:/Rebuild/high coded automation\" && .venv/Scripts/python -c \"\nimport sys; sys.path.insert\\(0, '.'\\)\nfrom execution.core import config, database, services, ai\nfrom execution.utils import formatters, validators\nfrom execution.bot import middleware, handlers\nprint\\('Todos os modulos OK'\\)\n\" 2>&1)",
+      "Bash(taskkill:*)"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+# ============================================================
+# Finance Bot — Dependências
+# Instalar com: pip install -r requirements.txt
+# ============================================================
+
+# Telegram
+python-telegram-bot==21.5
+
+# Banco de dados (Supabase / PostgreSQL)
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg2-binary==2.9.10        # Driver PostgreSQL
+
+# Variáveis de ambiente
+python-dotenv==1.0.1
+
+# Gemini AI — NLP para linguagem natural
+google-genai>=1.64.0
+
+# Data e hora
+pytz==2024.2
+
+# Validação e formatação
+pydantic==2.10.3
+
+# Relatórios / gráficos (opcional)
+matplotlib==3.9.3
+
+# Utilitários
+babel==2.16.0                  # Formatação de moeda (R$)

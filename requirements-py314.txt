@@ -1,0 +1,8 @@
+# Mínimo para rodar o bot com Python 3.14 (sem pydantic/anthropic — sem wheel ainda)
+# Use: pip install -r requirements-py314.txt
+python-telegram-bot==21.5
+sqlalchemy==2.0.36
+alembic==1.14.0
+python-dotenv==1.0.1
+pytz==2024.2
+babel==2.16.0
